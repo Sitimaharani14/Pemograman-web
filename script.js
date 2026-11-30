@@ -5,7 +5,7 @@ console.log("JavaSceript Poliban Digicarft Studio siap digunakan.");
 /* A. LOGIKA UNTUK HALAMAN PRODUK (produk.html) */
 
 // 1. Fungsi KOnfirmasi Pemesanan Paket Layanan
-function pesanpaket (namaPaket, hargaPaket) {
+function pesanPaket(namaPaket, hargaPaket) {
     let konfirmasi = confirm(
         "Anda memilih paket : " + namaPaket + " (" + hargaPaket + ")\n" +
         "Apakah Anda ingin melanjutkan ke halaman formulir kontak?"
@@ -24,14 +24,16 @@ function hitungEstimasi() {
     let hasilText = document.getElementById("hasil-estimasi");
 
     // Validasi pemilihan paket dasar
-    if (paketSelect.value) {
-        alert("Peringatan: Silahkan pilih salah satu paket layanan terlebih dahulu!");
+    if (!paketSelect.value) {
+        alert(
+            "Peringatan: Silahkan pilih salah satu paket layanan terlebih dahulu!",
+        );
         return;
     }
 
     let hargaDasar = parseInt(paketSelect.value);
-    let hargaTambahan = parseInt(addonSelect.value);
-    let total = hargaDasar + hargaTambahan;
+    let biayaTambahan = parseInt(addonSelect.value);
+    let total = hargaDasar + biayaTambahan;
 
     // Tampilkan hasil ke DOM dengan format Rupiah
     hasilText.innerText = "RP " + total.toLocaleString("id-ID");
@@ -45,21 +47,21 @@ function hitungEstimasi() {
 let jumlahLink = 1;
 
 // Fungsi Menambah Iputan Link referensi Baru
-function tambahInputLink () {
+function tambahInputLink() {
     jumlahLink++;
 
     // 1. Ambil elemen wadah penampung
-    let container = document.getElementById ("wadah-referensi");
+    let container = document.getElementById("wadah-referensi");
 
     // 2. Buat elemen baris wrapper baru  (<div>)
-    let divBaru = document.createElement ("div");
+    let divBaru = document.createElement("div");
     divBaru.className = "dynamic-input-row";
     divBaru.id = "referensi-row-" + jumlahLink;
 
     // 3. Masukkan template HTML untuk inputan baru beserta tombol hapus
     divBaru.innerHTML = `
         <input type="url" name="referensi_Link[]" placeholder=https://contoh-website-acuan-${jumlahLink}.com" class="input-dynamic">
-        <button type="button" class="btn-hapus" onlick="hapusInputLink" ('${divBaru.id}')">Hapus</button>"
+        <button type="button" class="btn-hapus" onclick="hapusInputLink('${divBaru.id}')">Hapus</button>
     `;
 
     // 4. Sisipkan elemen baru ke dalam container DOM
@@ -72,7 +74,7 @@ function tambahInputLink () {
 function hapusInputLink(rowId) {
     let barisTarget = document.getElementById(rowId);
     if (barisTarget) {
-        barisTarget.remove ();
+        barisTarget.remove();
         console.log("Elemen " + rowId + " berhasil dihapus.");
     }
 }

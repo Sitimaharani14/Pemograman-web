@@ -289,7 +289,7 @@ footer {
 }
 
 /* GRUP FORM & LABEL */
-.FORM-GROUP {
+.form-group {
     margin-bottom: 18px;
 }
 
@@ -324,7 +324,7 @@ footer {
     transition: var(--transition-fast);
 }
 
-/* EFEK ::highlight ASET INPUT DIKLIK/FOKUS */
+/* EFEK highlight SAAT INPUT DIKLIK/FOKUS */
 .form-group input:focus,
 .form-group select:focus,
 .form-group textarea:focus {
@@ -434,11 +434,11 @@ info-item strong {
     line-height: 0;
 }
 
-/* Penataan Input Dinamsi pada Halaman Kontak */
+/* Penataan Input Dinamis pada Halaman Kontak */
 .dynamic-input-row {
     display: flex;
     gap: 10px;
-    margin-buttom: 10px;
+    margin-bottom: 10px;
     align-items: center;
 }
 
