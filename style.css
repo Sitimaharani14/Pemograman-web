@@ -482,3 +482,263 @@ info-item strong {
 .btn-hapus:hover {
     background-color: #ffcdd2;
 }
+
+/* Reset dasar */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Segoe UI", Roboto, Arial, sans-serif;
+  background-color: #eef1f4;
+  color: #1f2937;
+  line-height: 1.6;
+  padding: 24px 12px;
+}
+
+/* Pembungkus utama */
+.page-wrapper {
+  max-width: 780px;
+  margin: 0 auto;
+  background-color: #ffffff;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(15, 23, 42, 0.08);
+}
+
+/* Header */
+.biodata-header {
+  background: linear-gradient(135deg, #9fb0bc 0%, #879aa8 100%);
+  padding: 28px 32px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+.header-left h1 {
+  font-size: 2.2rem;
+  font-weight: 600;
+  color: #111827;
+  letter-spacing: -0.02em;
+}
+
+.subtitle {
+  color: #1f2937;
+  font-size: 0.95rem;
+  margin-top: 4px;
+}
+
+.header-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 14px;
+}
+
+.header-nav a {
+  text-decoration: none;
+  font-size: 0.85rem;
+  color: #0f172a;
+  background-color: rgba(255, 255, 255, 0.6);
+  padding: 5px 12px;
+  border-radius: 999px;
+  transition: background-color 0.2s ease;
+}
+
+.header-nav a:hover {
+  background-color: #ffffff;
+}
+
+.header-photo {
+  flex-shrink: 0;
+  width: 116px;
+  height: 132px;
+  border-radius: 12px;
+  overflow: hidden;
+  border: 3px solid rgba(255, 255, 255, 0.85);
+  background-color: #cbd5e1;
+}
+
+.header-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top;
+  display: block;
+}
+
+/* Konten utama */
+.biodata-container {
+  padding: 24px 32px 32px;
+}
+
+.info-box {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  background-color: #dff1fc;
+  border: 1px solid #bae3fa;
+  border-radius: 10px;
+  padding: 14px 16px;
+  margin-bottom: 28px;
+  color: #0f172a;
+  font-size: 0.92rem;
+}
+
+.info-icon {
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  border: 1.5px solid #1f2937;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-family: Georgia, serif;
+  font-style: italic;
+  font-weight: bold;
+  font-size: 0.85rem;
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+/* Bagian umum */
+.section-block {
+  margin-bottom: 26px;
+}
+
+.section-block h2 {
+  font-size: 1.15rem;
+  font-weight: 600;
+  color: #111827;
+  padding-bottom: 8px;
+  border-bottom: 2px solid #cbd5e1;
+  margin-bottom: 14px;
+}
+
+.body-text {
+  color: #374151;
+  font-size: 0.96rem;
+}
+
+/* Detail pribadi */
+.details-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.detail-row {
+  display: grid;
+  grid-template-columns: 150px 1fr;
+  gap: 12px;
+  font-size: 0.95rem;
+}
+
+.detail-row dt {
+  color: #6b7280;
+  font-weight: 500;
+}
+
+.detail-row dd {
+  color: #111827;
+  font-weight: 500;
+}
+
+/* Pendidikan */
+.clean-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.period {
+  color: #6b7280;
+  font-size: 0.9rem;
+}
+
+/* Bagian Kemampuan: warna khusus & sejajar rapi (tanpa tag-list) */
+#kemampuan {
+  background-color: #eef6ff;
+  border: 1px solid #bfdbfe;
+  border-radius: 10px;
+  padding: 16px 20px;
+}
+
+#kemampuan h2 {
+  color: #1d4ed8;
+  border-bottom-color: #93c5fd;
+}
+
+#kemampuan ul {
+  list-style: disc;
+  list-style-position: inside;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px 24px;
+  margin: 0;
+  padding: 0;
+}
+
+#kemampuan li {
+  color: #1e3a8a;
+  font-weight: 500;
+  font-size: 0.95rem;
+}
+
+/* Pengalaman kerja */
+.exp-item {
+  padding: 12px 0;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.exp-item:last-child {
+  border-bottom: none;
+}
+
+.exp-item h3 {
+  font-size: 1rem;
+  color: #111827;
+  margin-bottom: 6px;
+}
+
+.exp-item ul {
+  padding-left: 20px;
+  margin-bottom: 6px;
+  color: #374151;
+}
+
+/* Footer */
+.biodata-footer {
+  background-color: #252c3a;
+  color: #f9fafb;
+  text-align: center;
+  padding: 16px 24px;
+  font-size: 0.88rem;
+}
+
+/* Responsif */
+@media (max-width: 600px) {
+  .biodata-header {
+    flex-direction: column-reverse;
+    align-items: flex-start;
+    padding: 22px;
+  }
+
+  .biodata-container {
+    padding: 20px;
+  }
+
+  .detail-row {
+    grid-template-columns: 1fr;
+    gap: 2px;
+  }
+
+  #kemampuan ul {
+    grid-template-columns: 1fr;
+  }
+}
+
