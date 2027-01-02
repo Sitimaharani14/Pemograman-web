@@ -5,7 +5,7 @@
     --accent-color: #FF9800;
     --secondary-color: #1A252C;
     --bg-light: #F4F7F6;
-    --white : #FFFFFF;
+    --white: #FFFFFF;
     --text-muted: #666666;
     --border-color: #E0E0E0;
     --shadow-soft: 0 4px 12px rgba(0, 0, 0, 0.08);
@@ -13,27 +13,30 @@
     --transition-fast: all 0.3s ease;
 }
 
-/* 2. CSS RISET & GLOBAL STYLES */
-* {
+
+
+
+/* 2. CSS RESET & GLOBAL STYLES */
+*{
     margin: 0;
     padding: 0;
     box-sizing: border-box;
 }
 
 body {
-    font-family: 'segeoe ui', Tahoma, Geneva, Verdana, sans-serif;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
     line-height: 1.6;
-    color: var(--secondary-color);
+    color: var(--secondry-color);
     background-color: var(--bg-light);
 }
 
 
-/* 3. LAYOUT CONTAINER */
+/*3. LAYOUT CONTAINER */
 .container {
     width: 90%;
     max-width: 1100px;
     margin: 0 auto;
-    padding: 0 15px;
+    padding: 0 15 px;
 }
 
 /* 4. HEADER & NAVIGASI */
@@ -43,26 +46,27 @@ header {
     padding: 25px 0;
     text-align: center;
     box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+
 }
 
-header h1 {
+header h1{
     font-size: 2rem;
     margin-bottom: 5px;
 }
 
-header p {
+header p{
     font-size: 0.95rem;
     opacity: 0.9;
     margin-bottom: 15px;
 }
 
-nav {
+nav{
     margin-top: 10px;
     font-size: 0.95rem;
 }
 
-nav a {
-    color: var(--white);
+nav a{
+    color : var(--white);
     text-decoration: none;
     padding: 6px 14px;
     margin: 0 2px;
@@ -70,33 +74,30 @@ nav a {
     transition: var(--transition-fast);
 }
 
-nav a:hover, nav a.active {
+nav a:hover, nav a.active{
     background-color: rgba(255, 255, 255, 0.25);
     font-weight: bold;
 }
-
-/* 5. MAIN CONTENT */
-
-main {
-    padding: 40px 0;
+/* main content */
+main{
+    padding: 40x 0;
+    background-color: var(--border color);
 }
-
 .section {
     margin-bottom: 50px;
-}                                                                                                                                                         
-
+}
 .section-title {
     text-align: center;
     font-size: 1.8rem;
-    color: var(--primary-color);
+    color: var(--secondary-color);
     margin-bottom: 5px;
 }
-
 .section-subtitle {
     text-align: center;
-    color: var(--text-muted);
+    font-size: 1.8rem;
+    color: var(--primary-dark);
     font-size: 0.95rem;
-    margin-bottom: 30px;
+    margin-bottom: px;
 }
 
 /* 6. CARD GRID */
@@ -107,7 +108,7 @@ main {
     justify-content: center;
 }
 
-/* 7. CARD Component */
+/* 7. Card Component */
 .card {
     background-color: var(--white);
     border-radius: 10px;
@@ -118,7 +119,7 @@ main {
     display: flex;
     flex-direction: column;
     transition: var(--transition-fast);
-    border: 1px solid var(--border-color);
+    boerder: 1px solid var(--boerder-color);
 }
 
 .card:hover {
@@ -140,13 +141,13 @@ main {
 }
 
 .card-title {
-    font-size: 1.2rem;
-    color: var(--secondary-color);
+    font-size: 1.2 rem;
+    column-gap: var(--secondary-color);
     margin-bottom: 10px;
 }
 
 .card-text {
-    font-size: 0.9rem;
+    font-size: 0,9rem;
     color: var(--text-muted);
     margin-bottom: 15px;
 }
@@ -168,18 +169,17 @@ main {
     border: 0;
 }
 
-.pricing-card .card-body {
+.pricing-card {
     text-align: center;
-    position: relative;
+    position: relative ;
 }
 
 .badge {
     display: inline-block;
     padding: 4px 12px;
     font-size: 0.75rem;
-    font-weight: bold;
     text-transform: uppercase;
-    background-color: #E0F2f1;
+    background-color: #E0F2F1;
     color: var(--primary-color);
     border-radius: 20px;
     margin-bottom: 12px;
@@ -207,12 +207,12 @@ main {
 }
 
 .card-features li::before {
-    content: "✓ ";
+    content:"√";
     color: var(--primary-color);
     font-weight: bold;
 }
 
-/* 10. BUTTONS */
+/*10. BUTTONS */
 .btn-primary {
     display: inline-block;
     background-color: var(--primary-color);
@@ -235,6 +235,7 @@ main {
     border: 2px solid var(--primary-color);
     transform: scale(1.03);
 }
+
 .pricing-card.featured:hover {
     transform: scale(1.1) translateY(-8px);
 }
@@ -244,7 +245,7 @@ main {
     color: var(--white);
 }
 
-/* 11. FOOTER */
+/* 11. FOOTER*/
 footer {
     background-color: var(--secondary-color);
     color: var(--white);
@@ -254,15 +255,14 @@ footer {
     font-size: 0.85rem;
 }
 
-/* 1. WADAH DUA KOLOM (LAYOUT FORM & INFO STUDIO) */
-.conctact-wrapper {
+/*1. WADAH DUA KOLOM (Layout Form & Info Studio*/
+.contact-wrapper {
     display: flex;
     flex-wrap: wrap;
     gap: 30px;
     align-items: flex-start;
 }
 
-/* 2. KOLOM KIRI: KARTU FORMULIR PEMESANAN */
 .contact-form-card {
     flex: 2 1 500px;
     background-color: var(--white);
@@ -271,8 +271,6 @@ footer {
     box-shadow: var(--shadow-soft);
     border: 1px solid var(--border-color);
 }
-
-/* PENATAAN FIELDSET & LEGEND */
 .form-fieldset {
     border: 1px solid var(--border-color);
     border-radius: 8px;
@@ -288,7 +286,7 @@ footer {
     font-size: 1.05rem;
 }
 
-/* GRUP FORM & LABEL */
+/* Grup Form & Label */
 .form-group {
     margin-bottom: 18px;
 }
@@ -301,12 +299,12 @@ footer {
     margin-bottom: 6px;
 }
 
-.required{
+.required {
     color: #e53935;
     font-weight: bold;
 }
 
-/* PENATAAN INPUT, TEXS, SELECT, DATE, DAN, TEXTAREA */
+/* Penataan input teks, select, date, dan textarea */
 .form-group input[type="text"],
 .form-group input[type="email"],
 .form-group input[type="tel"],
@@ -324,17 +322,17 @@ footer {
     transition: var(--transition-fast);
 }
 
-/* EFEK highlight SAAT INPUT DIKLIK/FOKUS */
+/* Efek highlight saat input diklik/fokus */
 .form-group input:focus,
 .form-group select:focus,
 .form-group textarea:focus {
     outline: none;
     border-color: var(--primary-color);
-    box-shadow: 0 0 0 3px rgba(0, 128, 128, 0.15);
+    box-shadow: 0 0 0 3px rgba (0, 128, 128, 0.15);
 }
 
-/* penataan Radio BUTTON & Checkbox */
-.radio-group, 
+/*Penataan radio button & checbox*/
+.radio-group,
 .checkbox-group {
     margin-top: 8px;
 }
@@ -348,8 +346,8 @@ footer {
 }
 
 .checkbox-item {
-    display: block;
-    margin-bottom: 8px;
+    display: inline-block;
+    margin-right: 20px;
     cursor: pointer;
     font-size: 0.95rem;
     color: var(--secondary-color);
@@ -361,7 +359,7 @@ footer {
     cursor: pointer;
 }
 
-/* Tombol Akal (KIRIM & RESET)*/
+/* Tombol aksi (kirim & reset)*/
 .form-actions {
     display: flex;
     gap: 15px;
@@ -384,7 +382,59 @@ footer {
     background-color: #d0d0d0;
 }
 
-/* 3. KOLOM KANAN: KARTU INFORMASI STUDIO & PETA */
+/* penataan radio & checbox */
+.radio-group, 
+.checkbox-group {
+    margin-top: 8px;
+}
+    
+
+.incline-label {
+    display: inline-block;
+    margin-right: 20px;
+    cursor: pointer;
+    font-size: 0.95rem;
+    color:var(--secondary-color);
+}
+
+.checbox-item {
+    display: inline-block;
+    margin-bottom: 8px;
+    cursor: pointer;
+    font-size: 0.95rem;
+    color: var(--secondary-color)
+}
+
+.inline-label input,
+.chechkbox-item input {
+    margin-right: 6px;
+    cursor: pointer;
+}
+
+
+/* Tombol Aksi */
+.form-actions {
+    display: flex;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.btn-secondary {
+    background-color: #e0e0e0;
+    color: #333333;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: var(--transition-fast);
+}
+
+.btn-secondary:hover {
+    background-color: #d0d0d0;
+}
+
+/* KOLOM KANAN: KARTU INFORMASI STUDI & PETA*/
 .contact-info-card {
     flex: 1 1 320px;
     background-color: var(--primary-color);
@@ -408,14 +458,14 @@ footer {
     line-height: 1.5;
 }
 
-info-item {
+.info-item {
     margin-bottom: 18px;
 }
 
-info-item strong {
+.info-item strong {
     display: block;
     font-size: 0.95rem;
-   margin-bottom: 4px;
+    margin-bottom: 4px;
 }
 
 .info-item p {
@@ -425,16 +475,16 @@ info-item strong {
     line-height: 1.5;
 }
 
-/* Wadah Google Maps Responsif */
+/*Wadah Google Maps Responsif*/
 .map-container {
     border-radius: 8px;
     overflow: hidden;
     margin-top: 10px;
-    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+    box-shadow: 0 2px 6px rgba(0,0,0,0.2);
     line-height: 0;
 }
 
-/* Penataan Input Dinamis pada Halaman Kontak */
+/*Penataan input dinamis pada halaman kontak*/
 .dynamic-input-row {
     display: flex;
     gap: 10px;
@@ -450,7 +500,7 @@ info-item strong {
     font-size: 0.95rem;
 }
 
-/* Tombol Tambah Link */
+/*Tombol tambah link*/
 .btn-tambah {
     background-color: #e8f5e9;
     color: #2e7d32;
@@ -467,7 +517,7 @@ info-item strong {
     background-color: #c8e6c9;
 }
 
-/* Tombol Hapus Baris */
+/*Tombol hapus baris*/
 .btn-hapus {
     background-color: #ffebee;
     color: #c62828;
@@ -480,7 +530,20 @@ info-item strong {
 }
 
 .btn-hapus:hover {
-    background-color: #ffcdd2;
+    background-color:#ffcdd2;
+}
+/* Reset dasar */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Georgia, 'Times New Roman', serif;
+    background-color: #eef1f5;
+    color: #111111;
+    line-height: 1.5;
 }
 
 /* Reset dasar */
@@ -675,12 +738,12 @@ body {
 
 #kemampuan ul {
   list-style: disc;
-  list-style-position: inside;
+  list-style-position: outside;
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 8px 24px;
   margin: 0;
-  padding: 0;
+  padding-left: 20px;
 }
 
 #kemampuan li {
@@ -741,4 +804,3 @@ body {
     grid-template-columns: 1fr;
   }
 }
-
